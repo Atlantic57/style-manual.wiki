@@ -30,12 +30,13 @@ In general, a reviewer should comment on:
 * Code quality: does the submitted code meet our standards?
 
 
-### If a PR is not approved
+If a PR is not approved:
 
 * Provide sufficient reason as to why, letting the submitter know what issues exist
 * Provide steps required to reproduce the error your are seeing, if not immediately obvious
 * Provide images or screen caps of issues that persist if it helps illustrate
 * Leave notes on a line-by-line basis where applicable, with an `@mention` to the submitter
+* Pertinent emoji and/or animated gifs to adequately express emotion
 
 ## Example
 
