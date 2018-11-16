@@ -1,7 +1,7 @@
 * [Overview](#overview)
 * [Submit Requirements](#submit-requirements)
 * [Review Requirements](#review-requirements)
-* [Example](#example)
+* [Submit Example](#submit-example)
 
 ## Overview 
 
@@ -38,7 +38,7 @@ If a PR is not approved:
 * Leave notes on a line-by-line basis where applicable, with an `@mention` to the submitter
 * Pertinent emoji and/or animated gifs to adequately express emotion
 
-## Example
+## Submit Example
 
 ### Creating Login
 
