@@ -42,10 +42,13 @@ In general, a reviewer should comment on:
 ### Creating Login
 
 #### Resolves
-* [ ] [#100](https://a57product.atlassian.net/secure/Dashboard.jspa) - Create login screen
-* [ ] [#101](https://a57product.atlassian.net/secure/Dashboard.jspa) - Successful user login
-* [ ] [#102](https://a57product.atlassian.net/secure/Dashboard.jspa) - User login errors
-* [ ] [#104](https://a57product.atlassian.net/secure/Dashboard.jspa) - User reset password
+* [ ] :star: [#100](https://a57product.atlassian.net/secure/Dashboard.jspa) - Create login screen
+* [ ] :star: [#101](https://a57product.atlassian.net/secure/Dashboard.jspa) - Successful user login
+* [ ] :star: [#102](https://a57product.atlassian.net/secure/Dashboard.jspa) - User login errors
+* [ ] :star: [#104](https://a57product.atlassian.net/secure/Dashboard.jspa) - User reset password
+
+#### Fixes
+* [ ] :bug: [#97](https://a57product.atlassian.net/secure/Dashboard.jspa) - Metadata not showing
 
 
 
