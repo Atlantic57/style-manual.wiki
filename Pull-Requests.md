@@ -56,7 +56,7 @@ Validate the above on the [test environment](https://www.atlantic57.com/).
 * Input limits set at 100 characters per-field
 
 #### Blockers
-* We should this seeded with client logins [#106](https://a57product.atlassian.net/secure/Dashboard.jspa) before we share outside company. 
+* We should seed test environment with client logins [#106](https://a57product.atlassian.net/secure/Dashboard.jspa) before we share outside company. 
 
 #### Deployment
 * This should not be deployed until mm/dd/yyyy.
