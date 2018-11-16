@@ -1,3 +1,8 @@
+* Overview
+* Submit Requirements
+* Review Requirements
+* Example 
+
 ## Overview 
 
 Pull requests should be created any time new features or bug-fixes require merging into a working build. As a general rule, a PR should be limited in scope and address an issue or small group of related issues rather than an entire epic. By keeping scope limited we can make sure that merging is easier and the reviewer isn't overwhelmed by the assignment. It's better to have many small PRs as opposed to a fewer, larger ones.
@@ -15,9 +20,9 @@ If helpful or relevant, a PR may also contain:
 * Screenshots that support/validate the fix
 * Any notes related to deployment nuances and timing
 
-## Reviewer Requirements
+## Review Requirements
 
-If assigned a PR, our goal is to review as soon as possible and no later than one working day. We have integrated the [Pull Reminders](https://pullreminders.com/) Slackbot into our workflow to send repeat reminders to the team and assignee when PRs are lingering. 
+If assigned a PR, our goal is to review as soon as possible, ideally no later than one working day. We have integrated the [Pull Reminders](https://pullreminders.com/) Slackbot into our workflow to send repeat reminders to the team and assignee when PRs are lingering. 
 
 In general, a reviewer should comment on:
 
@@ -32,7 +37,16 @@ In general, a reviewer should comment on:
 * Provide images or screen caps of issues that persist if it helps illustrate
 * Leave notes on a line-by-line basis where applicable, with an `@mention` to the submitter
 
-## Example of a proper PR
+## Example
+
+### Creating Login
+
+#### Resolves
+* [ ] Test issue number
+* [ ] Test issue number
+
+
+
 
 
 
