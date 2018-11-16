@@ -42,8 +42,10 @@ In general, a reviewer should comment on:
 ### Creating Login
 
 #### Resolves
-* [ ] Test issue number
-* [ ] Test issue number
+* [ ] [#100](https://a57product.atlassian.net/secure/Dashboard.jspa) - Create login screen
+* [ ] [#101](https://a57product.atlassian.net/secure/Dashboard.jspa) - Successful user login
+* [ ] [#102](https://a57product.atlassian.net/secure/Dashboard.jspa) - User login errors
+* [ ] [#104](https://a57product.atlassian.net/secure/Dashboard.jspa) - User reset password
 
 
 
