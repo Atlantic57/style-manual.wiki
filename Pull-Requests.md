@@ -5,7 +5,7 @@
 
 ## Overview 
 
-Pull requests should be created any time new features or bug-fixes require merging into a working build. As a general rule, a PR should be limited in scope and address an issue or small group of related issues rather than an entire epic. By keeping scope limited we can make sure that merging is easier and the reviewer isn't overwhelmed by the assignment. It's better to have many small PRs as opposed to a fewer, larger ones.
+Pull requests should be created any time new features or bug-fixes require merging into a working build. As a general rule, a PR should be limited in scope and address an issue or small group of related issues rather than an entire epic. By keeping scope limited we can make sure that merging is easier and the reviewer isn't overwhelmed by the assignment. It's better to have many small PRs as opposed to fewer, larger ones.
 
 ## Submit Requirements
 
@@ -33,7 +33,7 @@ In general, a reviewer should comment on:
 If a PR is not approved:
 
 * Provide sufficient reason as to why, letting the submitter know what issues exist
-* Provide steps required to reproduce the error your are seeing, if not immediately obvious
+* Provide steps required to reproduce the error you are seeing, if not immediately obvious
 * Provide images or screen caps of issues that persist if it helps illustrate
 * Leave notes on a line-by-line basis where applicable, with an `@mention` to the submitter
 * Pertinent emoji and/or animated gifs to adequately express emotion
